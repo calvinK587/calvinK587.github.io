@@ -1,0 +1,6 @@
+# Links in the header, in order.
+main:
+  - title: "Projects"
+    url: /projects/
+  - title: "CV"
+    url: /cv/

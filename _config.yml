@@ -1,0 +1,84 @@
+# Site settings. Restart `jekyll serve` after editing this file.
+locale                   : "en-US"
+site_theme               : "default"
+title                    : "Calvin Kwong"
+title_separator          : "-"
+name                     : "Calvin Kwong"
+description              : "Calvin Kwong - Statistics & Data Science student at UCLA"
+url                      : "https://calvinK587.github.io"
+baseurl                  : ""
+repository               : "calvinK587/calvinK587.github.io"
+
+# Sidebar. A blank field is hidden.
+author:
+  avatar           :  # to add a photo, put it in images/ and enter its file name here
+  name             : "Calvin Kwong"
+  bio              : "Statistics & Data Science student at UCLA"
+  location         : "Los Angeles, CA"
+  employer         : "UCLA"
+  email            : "marshmallo230@gmail.com"
+  github           : "calvinK587"
+  linkedin         :  # the part after linkedin.com/in/
+
+breadcrumbs              : false
+future                   : true
+read_more                : "disabled"
+comments:
+  provider               :
+atom_feed:
+  hide                   : true
+og_image                 : og-image.png
+analytics:
+  provider               : "false"
+
+include:
+  - _pages
+  - files
+exclude:
+  - .bundle
+  - .github
+  - assets/js/_main.js
+  - assets/js/theme.js
+  - assets/js/plugins
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - node_modules
+  - package.json
+  - package-lock.json
+  - vendor
+keep_files:
+  - .git
+encoding: "utf-8"
+markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+
+markdown: kramdown
+highlighter: rouge
+excerpt_separator: "\n\n"
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  entity_output: as_char
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+
+sass:
+  sass_dir: _sass
+  style: compressed
+
+permalink: /:categories/:title/
+timezone: America/Los_Angeles
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-redirect-from
